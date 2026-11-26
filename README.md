@@ -1,4 +1,8 @@
 # PoSh_ServerHelathChecks
+
+![Project logo](./logo.png)
+
+[Lead repository on GitHub](https://github.com/universalamateur/PoSh_ServerHelathChecks)
 Collection of PowerShell Scripts to use in a windows server environment for sysadmin tasks
 
 ## Free Space on Harddisks Server Check Script
